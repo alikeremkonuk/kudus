@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/mazgal_ok.tscn" id="mazgal_ok"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "mazgal_ok"
+baslik = "Mazgal oku"
+ipucu = "Parıltıyı görünce S ile çömel veya W ile zıpla."
+
+[node name="mazgal_ok" parent="." instance=ExtResource("mazgal_ok")]
+position = Vector2(884, 448)

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/sarkac_kutuk.tscn" id="sarkac_kutuk"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "sarkac_kutuk"
+baslik = "Sarkaç kütük"
+ipucu = "S ile çömel. Kütük uzaklaşınca ilerle."
+
+[node name="sarkac_kutuk" parent="." instance=ExtResource("sarkac_kutuk")]
+position = Vector2(602, 340)
+
+[node name="sarkac_kutuk1" parent="." instance=ExtResource("sarkac_kutuk")]
+position = Vector2(804, 340)
+faz = 1.1

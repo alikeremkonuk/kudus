@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/parkur/sarkac_kutuk.gd" id="1"]
+
+[node name="SarkacKutuk" type="Node2D" groups=["tuzak"]]
+script = ExtResource("1")

@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/yuvarlanan_kutuk.tscn" id="yuvarlanan_kutuk"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/kutuk_kaynagi.tscn" id="kutuk_kaynagi"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "yuvarlanan_kutuk"
+baslik = "Yuvarlanan kütük"
+ipucu = "Kütüğü ciritle veya üçüncü kılıç darbesiyle kır."
+
+[node name="yuvarlanan_kutuk" parent="." instance=ExtResource("yuvarlanan_kutuk")]
+position = Vector2(882, 478)
+bitis_x = 340.0
+
+[node name="kutuk_kaynagi" parent="." instance=ExtResource("kutuk_kaynagi")]
+position = Vector2(885, 500)
+bitis_x = 340.0

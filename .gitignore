@@ -1,0 +1,4 @@
+.godot/
+export/
+tests/araclar/cikti/
+*.log

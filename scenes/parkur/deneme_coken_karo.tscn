@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/coken_karo.tscn" id="coken_karo"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "coken_karo"
+baslik = "Çöken taş"
+ipucu = "Çatlak taşların üstünde dur. Düşünce soldan geri çık."
+
+[node name="coken_karo" parent="." instance=ExtResource("coken_karo")]
+position = Vector2(544, 500)
+
+[node name="coken_karo1" parent="." instance=ExtResource("coken_karo")]
+position = Vector2(608, 500)
+
+[node name="coken_karo2" parent="." instance=ExtResource("coken_karo")]
+position = Vector2(672, 500)

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/kutuk_kaynagi.tscn" id="kutuk_kaynagi"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "kutuk_kaynagi"
+baslik = "Kütük kaynağı"
+ipucu = "Toz kalktığında hazırlan. Kütük yaklaşınca zıpla."
+
+[node name="kutuk_kaynagi" parent="." instance=ExtResource("kutuk_kaynagi")]
+position = Vector2(861, 364)
+bitis_x = 325.0

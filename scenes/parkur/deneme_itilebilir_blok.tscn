@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/itilebilir_blok.tscn" id="itilebilir_blok"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/basinc_plakasi.tscn" id="basinc_plakasi"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/agir_kapi.tscn" id="agir_kapi"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "itilebilir_blok"
+baslik = "İtilebilir taş"
+ipucu = "Taşı sağa iterek kare yuvaya oturt."
+
+[node name="itilebilir_blok" parent="." instance=ExtResource("itilebilir_blok")]
+position = Vector2(540, 472)
+
+[node name="basinc_plakasi" parent="." instance=ExtResource("basinc_plakasi")]
+position = Vector2(698, 500)
+yalniz_agirlik = true
+hedefler = Array[NodePath]([NodePath("../agir_kapi")])
+
+[node name="agir_kapi" parent="." instance=ExtResource("agir_kapi")]
+position = Vector2(830, 500)

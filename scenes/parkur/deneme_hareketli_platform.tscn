@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/hareketli_platform.tscn" id="hareketli_platform"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "hareketli_platform"
+baslik = "Hareketli platform"
+ipucu = "W ile platforma atla ve karşı tarafa geç."
+
+[node name="hareketli_platform" parent="." instance=ExtResource("hareketli_platform")]
+position = Vector2(546, 436)
+bas = Vector2(546, 436)
+son = Vector2(796, 375)

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/araclar/nesne_deneme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/emniyet_noktasi.tscn" id="emniyet_noktasi"]
+[ext_resource type="PackedScene" path="res://scenes/parkur/olum_cukuru.tscn" id="olum_cukuru"]
+
+[node name="Deneme" type="Node2D"]
+script = ExtResource("1")
+tur = "emniyet_noktasi"
+baslik = "Emniyet noktası"
+ipucu = "İşareti geçip suya düş. Son güvenli yere dön."
+
+[node name="emniyet_noktasi" parent="." instance=ExtResource("emniyet_noktasi")]
+position = Vector2(530, 500)
+
+[node name="olum_cukuru" parent="." instance=ExtResource("olum_cukuru")]
+position = Vector2(698, 584)
+tur = 1

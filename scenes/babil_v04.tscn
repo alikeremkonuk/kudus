@@ -1,0 +1,93 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/babil_v04.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/oyuncu.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/kontrol_noktasi.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/cikis.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/duraklat_menu.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/komutan_boss.tscn" id="7"]
+
+[node name="BabilV04" type="Node2D"]
+script = ExtResource("1")
+
+[node name="KontrolNoktasi1" parent="." instance=ExtResource("3")]
+position = Vector2(2480, 580)
+indeks = 1
+
+[node name="KontrolNoktasi2" parent="." instance=ExtResource("3")]
+position = Vector2(5080, 580)
+indeks = 2
+
+[node name="KontrolNoktasi3" parent="." instance=ExtResource("3")]
+position = Vector2(7620, 580)
+indeks = 3
+
+[node name="KontrolNoktasi4" parent="." instance=ExtResource("3")]
+position = Vector2(9080, 580)
+indeks = 4
+
+[node name="KontrolNoktasi5" parent="." instance=ExtResource("3")]
+position = Vector2(11260, 760)
+indeks = 5
+
+[node name="KontrolNoktasi6" parent="." instance=ExtResource("3")]
+position = Vector2(13680, 860)
+indeks = 6
+
+[node name="KontrolNoktasi7" parent="." instance=ExtResource("3")]
+position = Vector2(15680, 580)
+indeks = 7
+
+[node name="KontrolNoktasi8" parent="." instance=ExtResource("3")]
+position = Vector2(16880, 580)
+indeks = 8
+
+[node name="KontrolNoktasi9" parent="." instance=ExtResource("3")]
+position = Vector2(18140, 580)
+indeks = 9
+
+[node name="KontrolNoktasi10" parent="." instance=ExtResource("3")]
+position = Vector2(18840, 580)
+indeks = 10
+
+[node name="KontrolNoktasi11" parent="." instance=ExtResource("3")]
+position = Vector2(20140, 580)
+indeks = 11
+
+[node name="KontrolNoktasi12" parent="." instance=ExtResource("3")]
+position = Vector2(20820, 580)
+indeks = 12
+
+[node name="KontrolNoktasi13" parent="." instance=ExtResource("3")]
+position = Vector2(23420, 580)
+indeks = 13
+
+[node name="KontrolNoktasi14" parent="." instance=ExtResource("3")]
+position = Vector2(24120, 580)
+indeks = 14
+
+[node name="KontrolNoktasi15" parent="." instance=ExtResource("3")]
+position = Vector2(25860, -300)
+indeks = 15
+
+[node name="KontrolNoktasi16" parent="." instance=ExtResource("3")]
+position = Vector2(28880, -450)
+indeks = 16
+
+[node name="KontrolNoktasi17" parent="." instance=ExtResource("3")]
+position = Vector2(32120, 580)
+indeks = 17
+
+[node name="SurKomutani" parent="." instance=ExtResource("7")]
+position = Vector2(33300, 532)
+
+[node name="Cikis" parent="." instance=ExtResource("4")]
+position = Vector2(33900, 580)
+
+[node name="Oyuncu" parent="." instance=ExtResource("2")]
+position = Vector2(180, 542)
+
+[node name="HUD" parent="." instance=ExtResource("5")]
+
+[node name="DuraklatMenu" parent="." instance=ExtResource("6")]
